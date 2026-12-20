@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>隱私權政策 — Poorvillix 工具</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        background: #f6f2ea;
+        color: #292524;
+        font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+        line-height: 1.8;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid #e7e5e4;
+        border-radius: 20px;
+        padding: 32px 28px;
+        box-shadow: 0 10px 30px rgba(28, 25, 23, 0.06);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 1.75rem;
+        color: #1c1917;
+      }
+      .meta {
+        margin: 0 0 24px;
+        font-size: 0.875rem;
+        color: #78716c;
+      }
+      h2 {
+        margin: 26px 0 8px;
+        font-size: 1.125rem;
+        color: #1c1917;
+      }
+      h3 {
+        margin: 16px 0 6px;
+        font-size: 1rem;
+        color: #292524;
+      }
+      p,
+      li {
+        font-size: 0.95rem;
+        color: #44403c;
+      }
+      ul {
+        padding-left: 1.25rem;
+        margin: 8px 0;
+      }
+      a {
+        color: #b45309;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .back {
+        display: inline-block;
+        margin-top: 28px;
+        font-size: 0.9rem;
+        font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <h1>隱私權政策</h1>
+        <p class="meta">適用範圍：Poorvillix 工具（poorvillix.github.io 及其子網站）｜最後更新：2026 年 12 月 20 日</p>
+
+        <p>
+          「Poorvillix 工具」（以下簡稱「本網站與旗下工具」）皆為在瀏覽器端運作的個人網頁應用程式。除非特定工具頁面另有明確說明，否則我們不會將你的個人資料、檔案或操作紀錄上傳到開發者自建或第三方伺服器。
+        </p>
+
+        <h2>1. Google 登入與 API 權限使用</h2>
+        <p>不同工具僅會在使用者主動登入或操作時，請求該工具功能所需的最小權限：</p>
+        <ul>
+          <li>
+            <strong>基本帳戶資訊（<code>userinfo.email</code>、<code>userinfo.profile</code>）</strong>：僅用於在網頁介面顯示目前登入帳號的名稱與電子郵件。
+          </li>
+        </ul>
+
+        <h3>各工具個別權限說明</h3>
+        <ul>
+          <li>
+            <strong><a href="./e-book/">靜閱 — 私人電子書架</a>（<code>/e-book/</code>）</strong>：
+            額外請求 <code>drive.readonly</code>（Google 雲端硬碟唯讀權限），僅用於列出你自行選擇的書庫資料夾中的 <code>.epub</code> 檔案，並下載至你目前裝置供離線閱讀。不會修改、搬移或刪除你的雲端硬碟檔案；閱讀進度、書籤與排版設定僅保存於裝置本機，不會跨裝置同步。
+          </li>
+        </ul>
+
+        <h2>2. 資料儲存方式</h2>
+        <ul>
+          <li>各工具所下載或暫存的資料（例如電子書快取、偏好設定、閱讀進度）僅儲存於你目前使用裝置的瀏覽器本機儲存空間（IndexedDB / localStorage）。</li>
+          <li>Google OAuth 存取權杖僅暫存於瀏覽器本機以減少重複登入；你可隨時在工具設定中登出清除。</li>
+        </ul>
+
+        <h2>3. 資料分享與第三方追蹤</h2>
+        <p>
+          我們不會販售、出租或分享你的任何個人資料與檔案內容給第三方，也不包含廣告或分析追蹤程式。
+        </p>
+
+        <h2>4. Google API 資料使用聲明</h2>
+        <p>
+          本網站與旗下工具對從 Google API 取得資訊之使用與傳輸，皆遵守
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+            Google API Services User Data Policy
+          </a>
+          （包含 Limited Use 限制使用規範）。
+        </p>
+
+        <h2>5. 刪除資料與撤銷授權</h2>
+        <p>
+          你隨時可以在各工具的設定介面中清除本機快取與登出，或透過瀏覽器清除網站資料。你也可以前往
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">
+            Google 帳戶安全性設定
+          </a>
+          撤銷授權。
+        </p>
+
+        <h2>6. 政策更新與聯絡方式</h2>
+        <p>
+          本政策將隨新增工具或功能調整而不定期更新並公告於此頁。如有疑問，請透過 GitHub 聯絡：
+          <a href="https://github.com/poorvillix/poorvillix.github.io" target="_blank" rel="noopener noreferrer">
+            github.com/poorvillix/poorvillix.github.io
+          </a>。
+        </p>
+
+        <a class="back" href="./">← 返回 Poorvillix 工具首頁</a>
+      </div>
+    </main>
+  </body>
+</html>

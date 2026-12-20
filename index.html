@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poorvillix 工具</title>
+    <meta name="description" content="Poorvillix 的個人網頁工具集合" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: #f6f2ea;
+        color: #292524;
+        font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+        line-height: 1.7;
+        display: flex;
+        flex-direction: column;
+      }
+      main {
+        flex: 1;
+        width: 100%;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 56px 20px 40px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 12px;
+      }
+      .brand-mark {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        background: #1c1917;
+        color: #fcd34d;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Georgia, serif;
+        font-size: 1.4rem;
+        font-weight: 700;
+        flex-shrink: 0;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.75rem;
+        color: #1c1917;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        margin: 0 0 32px;
+        color: #78716c;
+        font-size: 0.95rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 16px;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 22px 20px;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid #e7e5e4;
+        box-shadow: 0 8px 24px rgba(28, 25, 23, 0.05);
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      }
+      .card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 28px rgba(28, 25, 23, 0.09);
+        border-color: #d6d3d1;
+      }
+      .tag {
+        display: inline-block;
+        width: fit-content;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: #92400e;
+        background: #fef3c7;
+        padding: 2px 8px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 1.15rem;
+        color: #1c1917;
+      }
+      .card p {
+        margin: 0 0 14px;
+        font-size: 0.9rem;
+        color: #57534e;
+      }
+      .card-link {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #b45309;
+      }
+      footer {
+        max-width: 780px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 20px 20px 36px;
+        border-top: 1px solid #e7e5e4;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 0.85rem;
+        color: #78716c;
+      }
+      footer a {
+        color: #57534e;
+        text-decoration: none;
+      }
+      footer a:hover {
+        color: #b45309;
+        text-decoration: underline;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">P</div>
+        <h1>Poorvillix 工具</h1>
+      </div>
+      <p class="subtitle">個人開發的輕量網頁工具集，所有工具皆於瀏覽器端運作，重視隱私與本機體驗。</p>
+
+      <section class="grid" aria-label="工具列表">
+        <a class="card" href="./e-book/">
+          <div>
+            <span class="tag">閱讀器</span>
+            <h2>靜閱 — 私人電子書架</h2>
+            <p>唯讀連接 Google 雲端硬碟書庫，下載 EPUB 至本機離線閱讀，進度與設定僅保存於裝置內。</p>
+          </div>
+          <span class="card-link">開啟工具 →</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Poorvillix</span>
+      <nav class="links" aria-label="相關連結">
+        <a href="./privacy.html">隱私權政策</a>
+        <a href="./terms.html">服務條款</a>
+        <a href="https://github.com/poorvillix" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </footer>
+  </body>
+</html>
